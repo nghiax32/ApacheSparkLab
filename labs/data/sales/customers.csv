@@ -1,0 +1,201 @@
+customer_id,name,city,signup_date
+1,Phạm Khánh,Hà Nội,2024-11-06
+2,Phạm Minh,Đà Nẵng,2023-10-13
+3,Trần Lan,Đà Nẵng,2024-10-18
+4,Võ Minh,Huế,2024-07-03
+5,Huỳnh An,Hà Nội,2023-09-25
+6,Lê Thảo,Đà Nẵng,2023-02-09
+7,Trần Trang,Hải Phòng,2023-12-20
+8,Đỗ Long,Hải Phòng,2024-09-12
+9,Võ Dũng,Hải Phòng,2024-08-13
+10,Phạm Lan,Hà Nội,2024-03-22
+11,Nguyễn Quân,Cần Thơ,2024-11-17
+12,Phạm Mai,Hải Phòng,2023-03-13
+13,Bùi Long,Cần Thơ,2023-11-18
+14,Bùi Dũng,Huế,2023-11-04
+15,Võ Linh,Huế,2024-02-23
+16,Huỳnh Minh,Huế,2023-10-30
+17,Võ Giang,TP.HCM,2024-03-06
+18,Bùi Minh,Huế,2023-06-28
+19,Đặng Thảo,Đà Nẵng,2024-02-20
+20,Võ An,Đà Nẵng,2023-10-21
+21,Phạm Nam,Cần Thơ,2024-09-13
+22,Bùi Long,Hải Phòng,2024-03-28
+23,Vũ Vân,TP.HCM,2024-06-07
+24,Vũ Yến,TP.HCM,2024-11-05
+25,Trần Linh,Cần Thơ,2024-11-10
+26,Bùi Trang,Đà Nẵng,2023-04-06
+27,Phạm Vân,Đà Nẵng,2023-08-19
+28,Phạm Giang,Hà Nội,2023-02-17
+29,Phạm Phong,Cần Thơ,2023-03-16
+30,Vũ Nam,Huế,2024-08-12
+31,Phạm Việt,Huế,2024-01-29
+32,Vũ Minh,TP.HCM,2023-06-01
+33,Bùi Việt,Hà Nội,2023-04-20
+34,Phan Khánh,TP.HCM,2024-06-14
+35,Vũ Bình,Cần Thơ,2023-09-13
+36,Trần Ngọc,TP.HCM,2024-04-20
+37,Bùi Quân,Cần Thơ,2024-09-01
+38,Huỳnh Ngọc,Cần Thơ,2024-05-31
+39,Phan Sơn,Hải Phòng,2023-06-12
+40,Đỗ Phong,Hải Phòng,2023-09-23
+41,Phạm Tuấn,Đà Nẵng,2024-06-17
+42,Vũ Tuấn,TP.HCM,2023-10-09
+43,Vũ Chi,Huế,2023-10-20
+44,Phạm Lan,Đà Nẵng,2023-11-24
+45,Võ Chi,TP.HCM,2023-06-04
+46,Phạm Minh,Huế,2023-06-06
+47,Đỗ Hùng,Hà Nội,2024-02-29
+48,Phan Long,Cần Thơ,2024-04-22
+49,Phan Bình,TP.HCM,2024-03-06
+50,Phan Thảo,Huế,2023-01-21
+51,Đặng Minh,Hải Phòng,2023-01-07
+52,Huỳnh Linh,Hải Phòng,2024-03-05
+53,Võ Yến,Huế,2024-07-13
+54,Đặng Khánh,Hải Phòng,2023-08-13
+55,Hoàng Nam,Hải Phòng,2023-01-30
+56,Phan Long,Huế,2024-11-26
+57,Phan Yến,TP.HCM,2024-04-23
+58,Lê Trang,Cần Thơ,2023-01-28
+59,Phan Thảo,Cần Thơ,2024-11-09
+60,Nguyễn Chi,Huế,2024-03-14
+61,Lê Ngọc,TP.HCM,2023-02-21
+62,Hoàng Minh,Đà Nẵng,2023-08-05
+63,Vũ Long,Đà Nẵng,2024-01-24
+64,Hoàng Nam,Đà Nẵng,2023-03-25
+65,Vũ An,Huế,2024-07-06
+66,Nguyễn Mai,TP.HCM,2024-10-27
+67,Trần Tuấn,Hà Nội,2023-02-01
+68,Phạm Hùng,Hà Nội,2024-09-28
+69,Lê Khánh,TP.HCM,2024-04-29
+70,Bùi Dũng,Cần Thơ,2023-08-12
+71,Vũ Việt,Đà Nẵng,2024-01-13
+72,Lê Trang,Cần Thơ,2023-04-28
+73,Lê Linh,Hà Nội,2024-08-15
+74,Nguyễn Linh,Cần Thơ,2024-11-24
+75,Phan Minh,Huế,2023-07-23
+76,Trần Thảo,Huế,2024-10-04
+77,Phạm Dũng,Huế,2023-11-05
+78,Bùi Trang,Hà Nội,2024-08-02
+79,Nguyễn Mai,Cần Thơ,2024-03-14
+80,Bùi Mai,Hà Nội,2024-06-02
+81,Bùi Long,Hà Nội,2024-03-06
+82,Vũ Dũng,Hải Phòng,2024-01-06
+83,Bùi Ngọc,Huế,2023-06-06
+84,Phan Hà,Huế,2024-06-18
+85,Bùi Lan,Cần Thơ,2024-07-05
+86,Vũ Ngọc,Hải Phòng,2024-08-29
+87,Hoàng Long,TP.HCM,2023-03-30
+88,Hoàng Ngọc,TP.HCM,2024-04-20
+89,Đặng Trang,Huế,2024-01-24
+90,Huỳnh An,Hải Phòng,2023-11-29
+91,Lê Phong,TP.HCM,2023-12-30
+92,Hoàng Long,Đà Nẵng,2024-09-02
+93,Đỗ Lan,Cần Thơ,2023-01-11
+94,Võ Hùng,Hà Nội,2023-09-05
+95,Đỗ Nam,Hải Phòng,2024-07-22
+96,Phạm Việt,Hải Phòng,2024-10-23
+97,Đỗ Phong,Hải Phòng,2023-01-18
+98,Trần Linh,TP.HCM,2024-02-19
+99,Đỗ Khánh,Đà Nẵng,2024-11-10
+100,Đặng Mai,Hải Phòng,2024-07-20
+101,Võ Mai,Hải Phòng,2024-07-17
+102,Huỳnh Mai,Huế,2024-04-09
+103,Hoàng Linh,Đà Nẵng,2023-08-25
+104,Trần Yến,TP.HCM,2023-11-20
+105,Trần Yến,Cần Thơ,2023-07-09
+106,Phạm Hùng,Huế,2024-05-10
+107,Hoàng Yến,Cần Thơ,2024-06-21
+108,Đặng Linh,Hà Nội,2023-07-18
+109,Hoàng Khánh,Đà Nẵng,2023-07-03
+110,Hoàng An,Huế,2024-06-30
+111,Lê Lan,Hà Nội,2023-02-25
+112,Võ Linh,Huế,2023-05-10
+113,Bùi Phong,Hà Nội,2023-01-13
+114,Đặng Linh,Hải Phòng,2024-05-05
+115,Vũ Long,TP.HCM,2023-02-22
+116,Hoàng Phong,Hà Nội,2023-03-08
+117,Phan Phong,Hà Nội,2024-08-13
+118,Bùi Vân,Hà Nội,2023-06-05
+119,Lê Thảo,Đà Nẵng,2023-03-29
+120,Phạm Dũng,Cần Thơ,2024-03-02
+121,Đặng Trang,Cần Thơ,2023-08-20
+122,Võ Minh,Hải Phòng,2024-03-29
+123,Hoàng Thảo,Hải Phòng,2023-11-09
+124,Đặng Trang,Hà Nội,2024-09-16
+125,Đỗ Dũng,TP.HCM,2024-10-02
+126,Phạm Lan,Huế,2023-03-25
+127,Lê Khánh,TP.HCM,2024-07-19
+128,Trần Hà,Hà Nội,2024-02-23
+129,Vũ Việt,Cần Thơ,2024-04-26
+130,Hoàng Bình,TP.HCM,2023-10-23
+131,Đỗ Linh,Huế,2024-04-09
+132,Trần Vân,TP.HCM,2023-09-28
+133,Bùi Thảo,Huế,2023-07-22
+134,Phan Dũng,Cần Thơ,2023-08-19
+135,Bùi Giang,Đà Nẵng,2023-05-26
+136,Trần Bình,TP.HCM,2023-11-11
+137,Đặng Yến,Cần Thơ,2023-10-23
+138,Vũ Dũng,Hải Phòng,2023-11-08
+139,Đỗ Minh,Đà Nẵng,2024-05-27
+140,Võ Phong,Hải Phòng,2023-03-24
+141,Đặng Bình,Hải Phòng,2023-11-27
+142,Đặng Lan,Hà Nội,2023-04-04
+143,Phạm Vân,Cần Thơ,2024-08-24
+144,Nguyễn Vân,Đà Nẵng,2024-08-13
+145,Nguyễn Hà,Hải Phòng,2024-06-15
+146,Bùi Ngọc,Đà Nẵng,2023-07-05
+147,Đặng Nam,Huế,2024-05-18
+148,Trần Phong,Đà Nẵng,2024-02-23
+149,Huỳnh Long,Huế,2023-04-18
+150,Lê Long,Hải Phòng,2024-05-22
+151,Hoàng Vân,Hải Phòng,2024-07-17
+152,Nguyễn Ngọc,Hà Nội,2023-11-19
+153,Hoàng Long,Hà Nội,2024-02-18
+154,Võ An,Huế,2024-07-09
+155,Vũ Nam,Hà Nội,2023-07-12
+156,Võ Mai,Cần Thơ,2024-05-25
+157,Bùi Ngọc,Hà Nội,2023-07-28
+158,Hoàng Sơn,TP.HCM,2023-10-22
+159,Vũ Việt,Hải Phòng,2023-05-05
+160,Nguyễn Tuấn,Cần Thơ,2023-09-03
+161,Đỗ Hà,Đà Nẵng,2024-07-18
+162,Nguyễn Sơn,Hải Phòng,2023-04-06
+163,Phạm Dũng,Hải Phòng,2023-05-01
+164,Bùi Giang,Hải Phòng,2023-10-26
+165,Võ Việt,Đà Nẵng,2024-03-01
+166,Vũ Phong,TP.HCM,2024-04-12
+167,Võ Giang,Hải Phòng,2023-07-15
+168,Đặng Quân,Huế,2023-05-20
+169,Trần Lan,Hải Phòng,2023-12-15
+170,Võ Lan,Hà Nội,2023-10-17
+171,Đỗ Linh,Cần Thơ,2024-08-16
+172,Bùi Phong,TP.HCM,2024-04-02
+173,Võ Phong,Đà Nẵng,2023-12-07
+174,Võ Sơn,Hải Phòng,2024-04-11
+175,Huỳnh Hùng,Huế,2023-09-02
+176,Đặng Minh,TP.HCM,2024-02-25
+177,Nguyễn Long,Huế,2024-04-29
+178,Đỗ Minh,Hải Phòng,2024-11-10
+179,Bùi Giang,Hải Phòng,2023-02-07
+180,Lê Quân,Cần Thơ,2023-12-06
+181,Trần Ngọc,Hà Nội,2024-06-22
+182,Vũ An,Huế,2023-05-28
+183,Phan Tuấn,TP.HCM,2023-03-18
+184,Vũ Lan,Đà Nẵng,2024-09-30
+185,Đỗ Minh,Huế,2023-03-24
+186,Huỳnh Vân,Cần Thơ,2024-01-25
+187,Huỳnh Tuấn,Huế,2024-05-14
+188,Võ Bình,Cần Thơ,2023-03-12
+189,Phạm Tuấn,Huế,2023-10-22
+190,Phạm Yến,Hà Nội,2024-03-20
+191,Trần Tuấn,Huế,2023-04-13
+192,Vũ Hà,Huế,2023-11-03
+193,Nguyễn Bình,Đà Nẵng,2023-02-27
+194,Hoàng Mai,Đà Nẵng,2024-03-17
+195,Lê Khánh,Cần Thơ,2024-02-26
+196,Đặng Vân,TP.HCM,2023-06-24
+197,Lê Chi,Cần Thơ,2024-01-27
+198,Đặng Vân,TP.HCM,2024-05-24
+199,Đặng Giang,TP.HCM,2024-04-17
+200,Bùi Lan,Hải Phòng,2023-09-19

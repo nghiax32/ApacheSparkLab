@@ -1,0 +1,9 @@
+Apache Spark là một engine xử lý dữ liệu phân tán.
+Spark chia dữ liệu thành nhiều partition và xử lý song song trên nhiều executor.
+Driver lập kế hoạch, executor thực thi task.
+Transformation thì lười, action mới kích hoạt tính toán.
+Shuffle là khi dữ liệu phải di chuyển giữa các partition qua mạng.
+Shuffle tốn kém, vì vậy hãy giảm shuffle khi có thể.
+DataFrame giúp Spark hiểu cấu trúc dữ liệu và tối ưu truy vấn.
+Spark SQL và DataFrame dùng chung bộ tối ưu Catalyst.
+Học Spark từng bước, thực hành mỗi ngày, Spark sẽ không còn khó.

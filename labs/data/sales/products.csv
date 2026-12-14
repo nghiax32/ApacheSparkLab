@@ -1,0 +1,22 @@
+product_id,product_name,category,unit_price
+1,Tai nghe,Điện tử,201.72
+2,Bàn phím,Điện tử,270.18
+3,Chuột,Điện tử,142.25
+4,Màn hình,Điện tử,89.85
+5,Loa,Điện tử,166.25
+6,Sạc dự phòng,Điện tử,26.79
+7,Sách Spark,Sách,283.84
+8,Sách Python,Sách,296.36
+9,Sách SQL,Sách,93.25
+10,Tiểu thuyết,Sách,288.8
+11,Truyện tranh,Sách,208.64
+12,Áo thun,Thời trang,139.77
+13,Quần jean,Thời trang,94.13
+14,Giày,Thời trang,299.82
+15,Mũ,Thời trang,256.73
+16,Balo,Thời trang,36.46
+17,Nồi cơm,Gia dụng,117.5
+18,Ấm đun,Gia dụng,110.89
+19,Quạt,Gia dụng,92.28
+20,Đèn bàn,Gia dụng,211.29
+21,Bình nước,Gia dụng,11.47
