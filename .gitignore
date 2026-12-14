@@ -2,6 +2,13 @@
 .claude/.context-cache/
 .claude/settings.local.json
 
+# ----- Python / PySpark local artifacts -----
+labs/.venv/
+labs/output/
+__pycache__/
+.pytest_cache/
+spark-warehouse/
+
 # ----- Real projects (uncomment) -----
 # .claude/
 # CLAUDE.md
