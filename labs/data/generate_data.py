@@ -35,7 +35,7 @@ def path(*parts):
 
 def write_csv(file, header, rows):
     with open(path(file), "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(header)
         w.writerows(rows)
 
