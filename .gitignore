@@ -10,6 +10,6 @@ __pycache__/
 spark-warehouse/
 
 # ----- Real projects (uncomment) -----
-# .claude/
-# CLAUDE.md
-# CLAUDE.local.md
+.claude/
+CLAUDE.md
+CLAUDE.local.md
